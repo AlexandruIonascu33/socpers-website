@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://socpers.psihologietm.ro/sitemap.xml

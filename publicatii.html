@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Publicații | SOCPERS Lab – UVT</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="publicatii" data-title-key="pubs.title">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header id="site-header"></header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow" data-i18n="pubs.eyebrow"></span>
+        <h1 data-i18n="pubs.h1" data-i18n-html></h1>
+        <p class="lead" data-i18n="pubs.lead"></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <input type="search" id="pub-search" class="search-input" data-i18n-placeholder="pubs.searchPlaceholder" aria-label="Search publications">
+          <button type="button" class="filter-pill active" data-pub-filter="all" data-i18n="pubs.filterAll"></button>
+          <button type="button" class="filter-pill" data-pub-filter="featured" data-i18n="pubs.filterFeatured"></button>
+          <button type="button" class="filter-pill" data-pub-filter="ec" data-i18n="pubs.filterEc"></button>
+          <button type="button" class="filter-pill" data-pub-filter="implicit" data-i18n="pubs.filterImplicit"></button>
+          <button type="button" class="filter-pill" data-pub-filter="interventions" data-i18n="pubs.filterInterventions"></button>
+          <button type="button" class="filter-pill" data-pub-filter="decision" data-i18n="pubs.filterDecision"></button>
+        </div>
+
+        <div class="pubs-grid" id="pubs-list"></div>
+      </div>
+    </section>
+
+    <section class="section section-white">
+      <div class="container">
+        <h2 style="margin-bottom:1.5rem;" data-i18n="pubs.booksH2"></h2>
+        <div class="pubs-grid" id="books-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

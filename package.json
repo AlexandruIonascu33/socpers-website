@@ -1,0 +1,12 @@
+{
+  "name": "socpers-website",
+  "version": "2.0.0",
+  "private": true,
+  "description": "SOCPERS Research Lab — Faculty of Psychology and Educational Sciences, West University of Timișoara",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

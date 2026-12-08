@@ -1,0 +1,127 @@
+[
+  {
+    "id": "upcoming-addiction-study",
+    "date": "2026-12",
+    "tag": "recruitment",
+    "featured": true,
+    "title": {
+      "ro": "În pregătire: Studiu privind mecanismele psihologice ale dependenței (recrutare încă nedeschisă)",
+      "en": "Upcoming: Study on Psychological Mechanisms of Addiction (Recruitment Not Yet Open)"
+    },
+    "summary": {
+      "ro": "Echipa SOCPERS are în desfășurare un studiu dedicat mecanismelor emoționale și cognitive implicate în dependență. Recrutarea participanților nu este încă deschisă — vom publica detalii și link-ul de înscriere de îndată ce demarează colectarea datelor.",
+      "en": "The SOCPERS team is preparing an ongoing study on emotional and cognitive mechanisms in addiction. Participant recruitment is not open yet — we will post full details and sign-up links as soon as data collection opens."
+    },
+    "ctaLabel": {
+      "ro": "Solicită notificare",
+      "en": "Request notification"
+    },
+    "ctaHref": "mailto:ion.ionascu@e-uvt.ro?subject=Notificare%20studiu%20dependenta%20SOCPERS"
+  },
+  {
+    "id": "upcoming-impressions-study",
+    "date": "2026-12",
+    "tag": "recruitment",
+    "featured": true,
+    "title": {
+      "ro": "În pregătire: Studiu online despre formarea impresiilor față de organizații (recrutare încă nedeschisă)",
+      "en": "Upcoming: Online Study on Organizational Impression Formation (Recruitment Not Yet Open)"
+    },
+    "summary": {
+      "ro": "Pregătim un nou studiu experimental online despre formarea impresiilor organizaționale și efectele de halo. Recrutarea participanților nu este încă deschisă; pentru a fi anunțat(ă) când se lansează, scrie-ne la ion.ionascu@e-uvt.ro.",
+      "en": "We are preparing an upcoming online experimental study on organizational impression formation and halo effects. Participant recruitment is not open yet; email ion.ionascu@e-uvt.ro to be notified when it launches."
+    },
+    "ctaLabel": {
+      "ro": "Solicită notificare",
+      "en": "Request notification"
+    },
+    "ctaHref": "mailto:ion.ionascu@e-uvt.ro?subject=Notificare%20studii%20viitoare%20SOCPERS"
+  },
+  {
+    "id": "lab-meetings-recurring",
+    "date": "2026-12",
+    "tag": "event",
+    "featured": true,
+    "title": {
+      "ro": "Întâlnirile periodice ale laboratorului SOCPERS",
+      "en": "Regular SOCPERS Lab Meetings"
+    },
+    "summary": {
+      "ro": "Organizăm periodic întâlniri de laborator dedicate prezentării proiectelor în desfășurare, feedback-ului reciproc pe designuri experimentale, analizei datelor și sesiunilor de tip journal club. Studenții și masteranzii interesați să participe ne pot contacta la ion.ionascu@e-uvt.ro.",
+      "en": "We hold regular lab meetings featuring work-in-progress presentations, peer feedback on experimental designs, data analysis discussions, and journal clubs. Students interested in attending can reach out to ion.ionascu@e-uvt.ro."
+    },
+    "ctaLabel": {
+      "ro": "Solicită participarea",
+      "en": "Request to attend"
+    },
+    "ctaHref": "mailto:ion.ionascu@e-uvt.ro?subject=Participare%20intalniri%20laborator%20SOCPERS"
+  },
+  {
+    "id": "grant-romentalhealth-2026",
+    "date": "2026-07",
+    "tag": "grant",
+    "featured": false,
+    "title": {
+      "ro": "SOCPERS & UVT în consorțiul național de excelență RoMentalHealth (2026–2030)",
+      "en": "SOCPERS & UVT Join the National RoMentalHealth Center of Excellence (2026–2030)"
+    },
+    "summary": {
+      "ro": "Membri ai laboratorului SOCPERS (FPSE – UVT) fac parte din proiectul PNCDI IV Centre de Excelență RoMentalHealth (15CoEx/2026), dedicat cercetării multinivelare a sănătății mintale.",
+      "en": "Members of the SOCPERS Lab (FPSE – UVT) are part of the PNCDI IV Center of Excellence grant RoMentalHealth (15CoEx/2026), investigating multilevel mechanisms of mental health."
+    },
+    "ctaLabel": {
+      "ro": "Vezi granturile active",
+      "en": "View active grants"
+    },
+    "ctaHref": "granturi.html"
+  },
+  {
+    "id": "pub-faur-huzoaica-2025-2026",
+    "date": "2026-01",
+    "tag": "publication",
+    "featured": false,
+    "title": {
+      "ro": "Noi publicații în Journal of Personality și Collabra: Psychology",
+      "en": "New Publications in Journal of Personality and Collabra: Psychology"
+    },
+    "summary": {
+      "ro": "Echipa laboratorului a publicat noi contribuții despre evaluarea amenințării în condiționarea evaluativă (Faur & Sava, 2026) și despre transferul dincolo de valență și efectul de halo (Huzoaica, De Houwer, Perugini, Rusu & Sava, 2025).",
+      "en": "Lab members published new empirical work on threat appraisal in evaluative conditioning (Faur & Sava, 2026) and beyond valence transfer / pairing-based halo effects (Huzoaica, De Houwer, Perugini, Rusu & Sava, 2025)."
+    },
+    "ctaLabel": {
+      "ro": "Explorează publicațiile",
+      "en": "Explore publications"
+    },
+    "ctaHref": "publicatii.html"
+  },
+  {
+    "id": "archive-ecp18",
+    "date": "2016-07",
+    "tag": "event",
+    "featured": false,
+    "archive": true,
+    "title": {
+      "ro": "Arhivă: 18th European Conference on Personality (ECP18), Timișoara",
+      "en": "Archive: 18th European Conference on Personality (ECP18), Timișoara"
+    },
+    "summary": {
+      "ro": "Universitatea de Vest din Timișoara și echipa SOCPERS au găzduit cea de-a 18-a Conferință Europeană de Personalitate (EAPP), reunind cercetători de top din psihologia personalității.",
+      "en": "West University of Timișoara and the SOCPERS team hosted the 18th European Conference on Personality (EAPP), bringing together leading personality researchers."
+    }
+  },
+  {
+    "id": "archive-ec-workshop",
+    "date": "2012-09",
+    "tag": "event",
+    "featured": false,
+    "archive": true,
+    "title": {
+      "ro": "Arhivă: Workshop internațional – Changing Attitudes through Evaluative Conditioning",
+      "en": "Archive: International Workshop – Changing Attitudes through Evaluative Conditioning"
+    },
+    "summary": {
+      "ro": "Workshop internațional organizat la Timișoara (14–15 septembrie 2012), dedicat provocărilor metodologice și aplicațiilor condiționării evaluative.",
+      "en": "International workshop held in Timișoara (September 14–15, 2012) focusing on methodological challenges and applications of evaluative conditioning."
+    }
+  }
+]

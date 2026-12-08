@@ -1,0 +1,394 @@
+{
+  "articles": [
+    {
+      "year": 2026,
+      "authors": "Faur, D., & Sava, F. A.",
+      "title": "Beyond the Moderating Role of Neuroticism on Evaluative Conditioning: Threat Appraisal",
+      "journal": "Journal of Personality, 94(1), 5–12",
+      "doi": "10.1111/jopy.13017",
+      "category": "ec",
+      "featured": true,
+      "studyType": { "ro": "Studiu experimental", "en": "Experimental Study" },
+      "summary": {
+        "ro": "Investighează rolul evaluării amenințării (threat appraisal) ca mecanism explicativ care completează efectul moderator al nevrotismului în învățarea afectivă prin condiționare evaluativă.",
+        "en": "Investigates threat appraisal as an explanatory mechanism extending the moderating role of neuroticism in affective learning via evaluative conditioning."
+      },
+      "tags": ["Evaluative Conditioning", "Neuroticism", "Threat Appraisal"]
+    },
+    {
+      "year": 2025,
+      "authors": "Huzoaica, F. G., De Houwer, J., Perugini, M., Rusu, A., & Sava, F. A.",
+      "title": "Beyond valence transfer in an evaluative conditioning paradigm: On the nature of the phenomenon and its relation to personality",
+      "journal": "Collabra: Psychology, 11(1), 137108",
+      "doi": "10.1525/collabra.137108",
+      "category": "ec",
+      "featured": true,
+      "studyType": { "ro": "Studiu experimental", "en": "Experimental Study" },
+      "summary": {
+        "ro": "Demonstrează că asocierea stimulilor neutri cu imagini valențate generează nu doar transfer de valență (liking), ci și inferențe asupra unor trăsături specifice (efect de halo), în relație cu trăsăturile de personalitate.",
+        "en": "Shows that pairing neutral stimuli with valenced imagery drives not only valence transfer (liking) but also specific trait inferences (halo effects), linked to individual personality differences."
+      },
+      "tags": ["Halo Effect", "Evaluative Conditioning", "Personality"]
+    },
+    {
+      "year": 2024,
+      "authors": "Bunghez, C., Rusu, A., De Houwer, J., Perugini, M., Boddez, Y., & Sava, F. A.",
+      "title": "The Moderating Role of Neuroticism on Evaluative Conditioning: Evidence From Ambiguous Learning Situations",
+      "journal": "Social Psychological and Personality Science, 15(6), 718–727",
+      "doi": "10.1177/19485506231191861",
+      "category": "ec",
+      "featured": true,
+      "studyType": { "ro": "Studiu experimental", "en": "Experimental Study" },
+      "summary": {
+        "ro": "Analizează modul în care persoanele cu nivel ridicat de nevrotism manifestă distorsiuni în formarea atitudinilor atunci când contextele de învățare asociativă sunt ambigue sau ambivalente.",
+        "en": "Examines how individuals high in neuroticism exhibit attitude-formation biases when associative learning contexts are ambiguous or ambivalent."
+      },
+      "tags": ["Neuroticism", "Ambiguity", "Evaluative Conditioning"]
+    },
+    {
+      "year": 2024,
+      "authors": "Bunghez, C., De Houwer, J., Rusu, A., & Sava, F. A.",
+      "title": "Exploring the association between neuroticism and negativity bias in evaluative counterconditioning",
+      "journal": "Learning and Motivation, 88, 102039",
+      "doi": "10.1016/j.lmot.2024.102039",
+      "category": "ec",
+      "featured": false,
+      "studyType": { "ro": "Studiu experimental", "en": "Experimental Study" },
+      "summary": {
+        "ro": "Testează legătura dintre nevrotism și biasul negativității în proceduri de contracondiționare evaluativă, clarificând rezistența la schimbare a evaluărilor negative.",
+        "en": "Tests the link between neuroticism and negativity bias in evaluative counterconditioning, clarifying why negative evaluations resist change."
+      },
+      "tags": ["Counterconditioning", "Negativity Bias", "Neuroticism"]
+    },
+    {
+      "year": 2023,
+      "authors": "Casini, E., Richetin, J., Sava, F. A., & Perugini, M.",
+      "title": "The Moderating Role of Neuroticism on Evaluative Conditioning: New Insights on the Processes Underlying This Relationship",
+      "journal": "Collabra: Psychology, 9(1), 74820",
+      "doi": "10.1525/collabra.74820",
+      "category": "ec",
+      "featured": false,
+      "studyType": { "ro": "Studiu experimental", "en": "Experimental Study" },
+      "summary": {
+        "ro": "Explorează procesele cognitive care stau la baza moderării condiționării evaluative de către nevrotism în colaborare internațională UVT – Milano-Bicocca.",
+        "en": "Explores the cognitive processes underlying the moderation of evaluative conditioning by neuroticism in a UVT–Milano-Bicocca collaboration."
+      },
+      "tags": ["Neuroticism", "Cognitive Processes", "Evaluative Conditioning"]
+    },
+    {
+      "year": 2023,
+      "authors": "Maroiu, C., & Maricuțoiu, L. P.",
+      "title": "Choosing between the red and the blue pill. How do people decide when they face uncertainty regarding different treatment alternatives?",
+      "journal": "Journal of Evaluation in Clinical Practice, 29(2), 272–281",
+      "doi": "10.1111/jep.13762",
+      "category": "decision",
+      "featured": false,
+      "studyType": { "ro": "Studiu experimental", "en": "Experimental Study" },
+      "summary": {
+        "ro": "Investighează modul în care oamenii iau decizii privind alternativele de tratament clinic atunci când informațiile disponibile implică incertitudine.",
+        "en": "Investigates how people decide between clinical treatment alternatives when available evidence involves uncertainty."
+      },
+      "tags": ["Decision-Making", "Uncertainty", "Clinical Practice"]
+    },
+    {
+      "year": 2023,
+      "authors": "Bodnaru, A., Rusu, A., Blonk, R. W., Vîrgă, D., Iliescu, D., & Van den Broeck, A.",
+      "title": "iJobs – An online implementation of the JOBS II program for fostering reemployment: A feasibility and acceptability study",
+      "journal": "Internet Interventions, 34, 100674",
+      "doi": "10.1016/j.invent.2023.100674",
+      "category": "interventions",
+      "featured": false,
+      "studyType": { "ro": "Studiu de fezabilitate", "en": "Feasibility Study" },
+      "summary": {
+        "ro": "Evaluează fezabilitatea și acceptabilitatea adaptării online (iJobs) a programului validat JOBS II pentru susținerea reangajării și a sănătății mintale.",
+        "en": "Evaluates the feasibility and acceptability of an online adaptation (iJobs) of the validated JOBS II program supporting reemployment and mental health."
+      },
+      "tags": ["Digital Interventions", "Reemployment", "Occupational Health"]
+    },
+    {
+      "year": 2021,
+      "authors": "Maroiu, C., & Maricuțoiu, L. P.",
+      "title": "Is the transitivity of choices a proper measure of rationality?",
+      "journal": "Current Psychology, 40(6), 2654–2664",
+      "doi": "10.1007/s12144-019-00187-z",
+      "category": "decision",
+      "featured": false,
+      "studyType": { "ro": "Studiu empiric", "en": "Empirical Study" },
+      "summary": {
+        "ro": "Analizează critic măsura în care tranzitivitatea alegerilor reflectă raționalitatea normativă vs. ecologică în deciziile cotidiene.",
+        "en": "Critically examines whether choice transitivity is an adequate indicator of normative vs. ecological rationality in everyday decisions."
+      },
+      "tags": ["Rationality", "Decision-Making", "Choice Transitivity"]
+    },
+    {
+      "year": 2020,
+      "authors": "Sava, F. A., Payne, B. K., Măgurean, S., Iancu, D. E., & Rusu, A.",
+      "title": "Beyond contingency awareness: The role of influence awareness in resisting conditioned attitudes",
+      "journal": "Cognition and Emotion, 34(1), 156–169",
+      "doi": "10.1080/02699931.2019.1652146",
+      "category": "ec",
+      "featured": false,
+      "studyType": { "ro": "Studiu experimental", "en": "Experimental Study" },
+      "summary": {
+        "ro": "Diferențiază conștientizarea contingenței de conștientizarea influenței, arătând când și cum pot oamenii rezista modificărilor de atitudine induse prin condiționare.",
+        "en": "Distinguishes contingency awareness from influence awareness, showing when and how people can resist conditioned attitude shifts."
+      },
+      "tags": ["Influence Awareness", "Attitude Change", "Evaluative Conditioning"]
+    },
+    {
+      "year": 2019,
+      "authors": "Maricuțoiu, L. P., Payne, B. K., & Iliescu, D.",
+      "title": "It works both ways. Enhancing explicit self-esteem using the self-reference task",
+      "journal": "Journal of Experimental Social Psychology, 80, 8–16",
+      "doi": "10.1016/j.jesp.2018.08.017",
+      "category": "implicit",
+      "featured": false,
+      "studyType": { "ro": "Studiu experimental", "en": "Experimental Study" },
+      "summary": {
+        "ro": "Arată că sarcina de auto-referință poate crește nu doar stima de sine implicită, ci și stima de sine explicită, evidențiind interacțiunea bidirecțională dintre procesele automate și deliberative.",
+        "en": "Demonstrates that the self-reference task can enhance explicit self-esteem as well as implicit self-esteem, highlighting bidirectional automatic–deliberative links."
+      },
+      "tags": ["Self-Esteem", "Self-Reference Task", "Implicit Cognition"]
+    },
+    {
+      "year": 2019,
+      "authors": "Maricuțoiu, L. P., & Sârbescu, P.",
+      "title": "The relationship between faking and response latencies: A meta-analysis",
+      "journal": "European Journal of Psychological Assessment, 35(1), 3–13",
+      "doi": "10.1027/1015-5759/a000361",
+      "category": "implicit",
+      "featured": false,
+      "studyType": { "ro": "Meta-analiză", "en": "Meta-Analysis" },
+      "summary": {
+        "ro": "Sintetizează meta-analitic relația dintre dezirabilitatea socială / distorsionarea răspunsurilor (faking) și latențele de răspuns în evaluarea psihologică.",
+        "en": "Meta-analytically synthesizes the relationship between faking / socially desirable responding and response latencies in psychological assessment."
+      },
+      "tags": ["Meta-Analysis", "Response Latency", "Psychometrics"]
+    },
+    {
+      "year": 2019,
+      "authors": "Curșeu, P. L., Ilieș, R., Vîrgă, D., Maricuțoiu, L. P., & Sava, F. A.",
+      "title": "Personality characteristics that are valued in teams: Not always 'more is better'?",
+      "journal": "International Journal of Psychology, 54(5), 638–649",
+      "doi": "10.1002/ijop.12511",
+      "category": "decision",
+      "featured": false,
+      "studyType": { "ro": "Studiu empiric", "en": "Empirical Study" },
+      "summary": {
+        "ro": "Investighează relațiile neliniare dintre trăsăturile de personalitate și modul în care membrii sunt evaluați și valorizați în echipele de lucru.",
+        "en": "Investigates nonlinear relationships between personality traits and how individual members are valued within work teams."
+      },
+      "tags": ["Teams", "Personality", "Organizational Psychology"]
+    },
+    {
+      "year": 2018,
+      "authors": "Iancu, A. E., Rusu, A., Măroiu, C., Păcurar, R., & Maricuțoiu, L. P.",
+      "title": "The effectiveness of interventions aimed at reducing teacher burnout: A meta-analysis",
+      "journal": "Educational Psychology Review, 30, 373–396",
+      "doi": "10.1007/s10648-017-9420-8",
+      "category": "interventions",
+      "featured": false,
+      "studyType": { "ro": "Meta-analiză", "en": "Meta-Analysis" },
+      "summary": {
+        "ro": "Evaluează meta-analitic eficiența intervențiilor destinate reducerii epuizării profesionale (burnout) în rândul cadrelor didactice și identifică factorii moderatori.",
+        "en": "Meta-analytically evaluates the effectiveness of interventions designed to reduce teacher burnout and identifies key moderators."
+      },
+      "tags": ["Meta-Analysis", "Burnout", "Interventions"]
+    },
+    {
+      "year": 2018,
+      "authors": "Tulbure, B. T., Rusu, A., Sava, F. A., Sălăgean, N., & Farchione, T. J.",
+      "title": "A web-based transdiagnostic intervention for affective and mood disorders: Randomized controlled trial",
+      "journal": "JMIR Mental Health, 5(2), e36",
+      "doi": "10.2196/mental.8901",
+      "category": "interventions",
+      "featured": false,
+      "studyType": { "ro": "Studiu clinic randomizat (RCT)", "en": "Randomized Controlled Trial (RCT)" },
+      "summary": {
+        "ro": "Testează într-un studiu clinic randomizat eficiența unei intervenții transdiagnostice livrate online pentru tulburările afective și de anxietate.",
+        "en": "Tests the efficacy of a web-based transdiagnostic psychological intervention for affective and anxiety disorders in an RCT."
+      },
+      "tags": ["RCT", "Digital Mental Health", "Transdiagnostic"]
+    },
+    {
+      "year": 2018,
+      "authors": "Vîrgă, D., & Rusu, A.",
+      "title": "Core self-evaluations, job search behaviour and health complaints: The mediating role of job search self-efficacy",
+      "journal": "Career Development International, 23(3), 261–273",
+      "doi": "10.1108/CDI-11-2017-0208",
+      "category": "decision",
+      "featured": false,
+      "studyType": { "ro": "Studiu empiric", "en": "Empirical Study" },
+      "summary": {
+        "ro": "Evidențiază rolul mediator al autoeficacității în căutarea unui loc de muncă între autoevaluările centrale, comportamentul de căutare și acuzele somatice.",
+        "en": "Highlights the mediating role of job search self-efficacy linking core self-evaluations, job search behavior, and health complaints."
+      },
+      "tags": ["Job Search", "Self-Efficacy", "Occupational Health"]
+    },
+    {
+      "year": 2017,
+      "authors": "Maricuțoiu, L. P., Sulea, C., & Iancu, A.",
+      "title": "Work engagement or burnout: Which comes first? A meta-analysis of longitudinal evidence",
+      "journal": "Burnout Research, 5, 35–43",
+      "doi": "10.1016/j.burn.2017.05.001",
+      "category": "interventions",
+      "featured": false,
+      "studyType": { "ro": "Meta-analiză longitudinală", "en": "Longitudinal Meta-Analysis" },
+      "summary": {
+        "ro": "Analizează relațiile reciproce în timp dintre angajamentul în muncă și burnout pe baza dovezilor longitudinale disponibile în literatură.",
+        "en": "Examines reciprocal longitudinal relationships between work engagement and burnout across existing multi-wave studies."
+      },
+      "tags": ["Meta-Analysis", "Work Engagement", "Burnout"]
+    },
+    {
+      "year": 2017,
+      "authors": "Rusu, A., Sârbescu, P., Moza, D., & Stancu, A.",
+      "title": "Implicit attitudes towards risky driving: Development and validation of an affect misattribution procedure for speeding",
+      "journal": "Accident Analysis & Prevention, 100, 15–22",
+      "doi": "10.1016/j.aap.2016.12.022",
+      "category": "implicit",
+      "featured": false,
+      "studyType": { "ro": "Validare psihometrică", "en": "Psychometric Validation" },
+      "summary": {
+        "ro": "Dezvoltă și validează o procedură de atribuire afectivă (AMP) pentru evaluarea atitudinilor implicite față de viteza excesivă în trafic.",
+        "en": "Develops and validates an Affect Misattribution Procedure (AMP) for assessing implicit attitudes toward speeding."
+      },
+      "tags": ["Implicit Attitudes", "AMP", "Traffic Psychology"]
+    },
+    {
+      "year": 2016,
+      "authors": "Maricuțoiu, L. P., Sava, F. A., & Butta, O.",
+      "title": "The effectiveness of controlled interventions on employees' burnout: A meta-analysis",
+      "journal": "Journal of Occupational and Organizational Psychology, 89(1), 1–27",
+      "doi": "10.1111/joop.12099",
+      "category": "interventions",
+      "featured": false,
+      "studyType": { "ro": "Meta-analiză", "en": "Meta-Analysis" },
+      "summary": {
+        "ro": "Meta-analiză de referință asupra eficienței intervențiilor controlate pentru reducerea epuizării profesionale la angajați, comparând tipuri de intervenții și dimensiuni ale burnout-ului.",
+        "en": "Landmark meta-analysis on the effectiveness of controlled interventions for employee burnout across intervention types and burnout dimensions."
+      },
+      "tags": ["Meta-Analysis", "Employee Burnout", "Workplace Interventions"]
+    },
+    {
+      "year": 2016,
+      "authors": "Neguț, A., Matu, S. A., Sava, F. A., & David, D.",
+      "title": "Task difficulty of virtual reality-based assessment tools compared to classical paper-and-pencil or computerized measures: A meta-analytic approach",
+      "journal": "Computers in Human Behavior, 54, 414–424",
+      "doi": "10.1016/j.chb.2015.08.029",
+      "category": "implicit",
+      "featured": false,
+      "studyType": { "ro": "Meta-analiză", "en": "Meta-Analysis" },
+      "summary": {
+        "ro": "Compară meta-analitic dificultatea sarcinilor din instrumentele de evaluare bazate pe realitate virtuală (VR) cu metodele clasice creion-hârtie și computerizate.",
+        "en": "Meta-analytically compares task difficulty of virtual reality-based assessment tools against classical paper-and-pencil and computerized measures."
+      },
+      "tags": ["Virtual Reality", "Psychological Assessment", "Meta-Analysis"]
+    },
+    {
+      "year": 2016,
+      "authors": "Maroiu, C., Maricuțoiu, L. P., & Sava, F. A.",
+      "title": "Explicit self-esteem and contingencies of self-worth: The moderating role of implicit self-esteem",
+      "journal": "Personality and Individual Differences, 99, 235–241",
+      "doi": "10.1016/j.paid.2016.05.022",
+      "category": "implicit",
+      "featured": false,
+      "studyType": { "ro": "Studiu empiric", "en": "Empirical Study" },
+      "summary": {
+        "ro": "Analizează modul în care stima de sine implicită moderează relația dintre stima de sine explicită și contingențele valorii personale.",
+        "en": "Examines how implicit self-esteem moderates the relationship between explicit self-esteem and contingencies of self-worth."
+      },
+      "tags": ["Implicit Self-Esteem", "Self-Worth", "Personality"]
+    },
+    {
+      "year": 2016,
+      "authors": "Măgurean, S., Constantin, T., & Sava, F. A.",
+      "title": "The indirect effect of evaluative conditioning on smoking",
+      "journal": "Journal of Substance Use, 21(2), 198–203",
+      "doi": "10.3109/14659891.2015.1005183",
+      "category": "ec",
+      "featured": false,
+      "studyType": { "ro": "Studiu experimental", "en": "Experimental Study" },
+      "summary": {
+        "ro": "Investighează efectele indirecte ale condiționării evaluative asupra atitudinilor implicite și comportamentului asociat fumatului.",
+        "en": "Investigates indirect effects of evaluative conditioning on implicit attitudes and smoking-related behavior."
+      },
+      "tags": ["Evaluative Conditioning", "Health Behavior", "Smoking"]
+    },
+    {
+      "year": 2015,
+      "authors": "Rusu, A., Măirean, C., Hojbotă, A. M., Gherasim, L. R., & Gavriloaiei, S. I.",
+      "title": "Relationships of career adaptabilities with explicit and implicit self-concepts",
+      "journal": "Journal of Vocational Behavior, 89, 92–101",
+      "doi": "10.1016/j.jvb.2015.05.003",
+      "category": "implicit",
+      "featured": false,
+      "studyType": { "ro": "Studiu empiric", "en": "Empirical Study" },
+      "summary": {
+        "ro": "Explorează relațiile dintre adaptabilitatea în carieră și conceptul de sine evaluat atât prin măsuri explicite, cât și prin măsuri implicite.",
+        "en": "Explores relationships between career adaptabilities and both explicit and implicit self-concept assessments."
+      },
+      "tags": ["Career Adaptability", "Implicit Self-Concept", "Vocational Psychology"]
+    },
+    {
+      "year": 2014,
+      "authors": "Vîrgă, D., Curșeu, P. L., Maricuțoiu, L., Sava, F. A., Macsinga, I., & Măgurean, S.",
+      "title": "Personality, Relationship Conflict, and Teamwork-Related Mental Models",
+      "journal": "PLoS ONE, 9(11), e110223",
+      "doi": "10.1371/journal.pone.0110223",
+      "category": "decision",
+      "featured": false,
+      "studyType": { "ro": "Studiu empiric", "en": "Empirical Study" },
+      "summary": {
+        "ro": "Analizează cum trăsăturile de personalitate și conflictul relațional modelează modelele mentale partajate și calitatea muncii în echipă.",
+        "en": "Analyzes how personality traits and relationship conflict shape teamwork-related mental models and team effectiveness."
+      },
+      "tags": ["Teamwork", "Mental Models", "Personality"]
+    },
+    {
+      "year": 2012,
+      "authors": "Sava, F. A., Maricuțoiu, L. P., Rusu, S., Macsinga, I., Vîrgă, D., Cheng, C. M., & Payne, B. K.",
+      "title": "An inkblot for the implicit assessment of personality: The Semantic Misattribution Procedure",
+      "journal": "European Journal of Personality, 26(6), 613–628",
+      "doi": "10.1002/per.1861",
+      "category": "implicit",
+      "featured": true,
+      "studyType": { "ro": "Validare psihometrică", "en": "Psychometric Validation" },
+      "summary": {
+        "ro": "Articolul fondator care introduce și validează Procedura de Atribuire Semantică (SMP) pentru evaluarea implicită a dimensiunilor Big Five cu rezistență crescută la dezirabilitatea socială.",
+        "en": "Foundational paper introducing and validating the Semantic Misattribution Procedure (SMP) for implicit Big Five personality assessment with increased resistance to social desirability."
+      },
+      "tags": ["SMP", "Implicit Personality", "Big Five"]
+    }
+  ],
+  "booksAndPatents": [
+    {
+      "year": 2017,
+      "type": { "ro": "Carte", "en": "Book" },
+      "authors": "Popa, C., Sava, F. A., & David, D. (Eds.)",
+      "title": "Psihoterapiile cognitive și comportamentale în tulburările de personalitate. Aplicații practice și noi direcții",
+      "publisher": "Editura Trei, București"
+    },
+    {
+      "year": 2011,
+      "type": { "ro": "Carte", "en": "Book" },
+      "authors": "Sava, F. A. (Ed.)",
+      "title": "Metode implicite de investigare a personalității",
+      "publisher": "Editura Polirom, Iași"
+    },
+    {
+      "year": 2010,
+      "type": { "ro": "Brevet OSIM", "en": "Patent (OSIM)" },
+      "authors": "Sava, F. A.",
+      "title": "DECAS – Profilul de personalitate în versiunea Big-Five",
+      "publisher": "OSIM România, nr. înregistrare 112683/2010 (SC PsihoProiect SRL)"
+    },
+    {
+      "year": 2008,
+      "type": { "ro": "Carte", "en": "Book" },
+      "authors": "Sava, F. A. (Ed.)",
+      "title": "Inventarul de personalitate DECAS. Manualul utilizatorului",
+      "publisher": "Editura ArtPress, Timișoara"
+    }
+  ]
+}

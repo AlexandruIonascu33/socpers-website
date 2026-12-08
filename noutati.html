@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noutăți & Evenimente | SOCPERS Lab – UVT</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="noutati" data-title-key="news.title">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header id="site-header"></header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow" data-i18n="news.eyebrow"></span>
+        <h1 data-i18n="news.h1" data-i18n-html></h1>
+        <p class="lead" data-i18n="news.lead"></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <button type="button" class="filter-pill active" data-news-filter="all" data-i18n="news.filterAll"></button>
+          <button type="button" class="filter-pill" data-news-filter="recruitment" data-i18n="news.filterRecruitment"></button>
+          <button type="button" class="filter-pill" data-news-filter="event" data-i18n="news.filterEvent"></button>
+          <button type="button" class="filter-pill" data-news-filter="grant" data-i18n="news.filterGrant"></button>
+          <button type="button" class="filter-pill" data-news-filter="publication" data-i18n="news.filterPublication"></button>
+        </div>
+
+        <div class="news-grid" id="news-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

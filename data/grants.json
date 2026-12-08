@@ -1,0 +1,254 @@
+[
+  {
+    "id": "romentalhealth",
+    "acronym": "RoMentalHealth",
+    "status": "active",
+    "period": "2026–2030",
+    "code": "PN-IV-P6-6.1-CoEx-2024-0139 (Contract 15CoEx/2026)",
+    "funder": "PNCDI IV – Centre de Excelență (UEFISCDI)",
+    "pi": {
+      "ro": "Consorțiu coordonat UBB cu partener UVT (cercetători SOCPERS: Conf. Univ. Dr. Andrei Rusu, Asist. Univ. Dr. Cătălina Bunghez ș.a.)",
+      "en": "UBB-coordinated consortium with UVT partner (SOCPERS researchers: Assoc. Prof. Andrei Rusu, Assist. Prof. Cătălina Bunghez et al.)"
+    },
+    "title": {
+      "ro": "Sănătatea mintală într-o societate în schimbare rapidă: o abordare multinivelară, de la gene și molecule la rețele cerebrale și sisteme psihosociale",
+      "en": "Mental health in a rapidly changing society: a multilevel approach, from genes and molecules to brain networks and psychosocial systems"
+    },
+    "description": {
+      "ro": "Proiect național de tip Centru de Excelență care reunește cercetători din psihologie, neuroștiințe și științe clinice pentru a înțelege mecanismele multinivelare ale sănătății mintale și ale vulnerabilității emoționale, incluzând componenta longitudinală RoMIND.",
+      "en": "National Center of Excellence consortium uniting researchers across psychology, neuroscience, and clinical sciences to investigate multilevel mechanisms of mental health and emotional vulnerability, including the RoMIND longitudinal study."
+    },
+    "url": "https://romindstudy.ro/"
+  },
+  {
+    "id": "winmpc",
+    "acronym": "WINMPC",
+    "status": "active",
+    "period": "2025–2026",
+    "code": "CNCS – UEFISCDI (Resurse Umane)",
+    "funder": "CNCS – UEFISCDI",
+    "budget": "499.998 RON (~100.000 EUR)",
+    "pi": {
+      "ro": "Conf. Univ. Dr. Andrei Rusu",
+      "en": "Assoc. Prof. Andrei Rusu, PhD"
+    },
+    "title": {
+      "ro": "Ce funcționează mai bine și pentru cine? Examinarea intervențiilor pentru starea de bine a angajaților prin meta-analiză în rețea și intervenții personalizate",
+      "en": "What works better, and for whom? Examining interventions for employee well-being through the frameworks of network meta-analysis and personalized care"
+    },
+    "description": {
+      "ro": "Proiectul realizează o meta-analiză comprehensivă a studiilor randomizate controlate privind intervențiile organizaționale pentru comportamente proactive și stare de bine, dezvoltând apoi un cadru de intervenție online personalizată inspirat din medicina personalizată.",
+      "en": "Conducts a comprehensive systematic review and network meta-analysis of randomized controlled trials on employee-directed interventions, followed by the development of an online personalized workplace well-being framework."
+    }
+  },
+  {
+    "id": "afflearn",
+    "acronym": "AFFLEARN",
+    "status": "completed",
+    "period": "2021–2023",
+    "code": "CNCS – UEFISCDI (Cercetare exploratorie PCE)",
+    "funder": "CNCS – UEFISCDI",
+    "budget": "1.197.351 RON (~249.858 EUR)",
+    "pi": {
+      "ro": "Prof. Univ. Dr. Florin Alin Sava",
+      "en": "Prof. Florin Alin Sava, PhD"
+    },
+    "title": {
+      "ro": "Cum devine cerul albastru gri? Examinarea sensibilității persoanelor cu nevrotism ridicat la procesarea stimulilor negativi în condiționarea evaluativă",
+      "en": "How does the blue sky become grey? Examining the sensitivity of neurotics for processing negative stimuli in evaluative conditioning"
+    },
+    "description": {
+      "ro": "Proiect experimental care investighează modul în care nevrotismul modelează învățarea afectivă în paradigme de condiționare evaluativă, clarificând mecanismele vulnerabilității emoționale.",
+      "en": "Experimental project investigating how neuroticism shapes affective learning in evaluative conditioning paradigms, clarifying explanatory mechanisms of emotional vulnerability."
+    }
+  },
+  {
+    "id": "learnvul",
+    "acronym": "LEARNVUL",
+    "status": "completed",
+    "period": "2021–2023",
+    "code": "Horizon 2020 Twinning / UEFISCDI",
+    "funder": "Horizon 2020 & CNCS – UEFISCDI",
+    "budget": "180.264 RON (co-finanțare națională)",
+    "pi": {
+      "ro": "Prof. Univ. Dr. Florin Alin Sava",
+      "en": "Prof. Florin Alin Sava, PhD"
+    },
+    "title": {
+      "ro": "Învățarea la persoanele vulnerabile emoțional (LEARNVUL)",
+      "en": "Learning in emotionally vulnerable people (LEARNVUL)"
+    },
+    "description": {
+      "ro": "Proiect european Twinning în cadrul Horizon 2020 dedicat colaborării internaționale (UVT, Ghent University, University of Milano-Bicocca) pentru cercetarea mecanismelor de învățare în vulnerabilitatea emoțională.",
+      "en": "Horizon 2020 Twinning consortium strengthening international collaboration (UVT, Ghent University, University of Milano-Bicocca) on learning mechanisms in emotional vulnerability."
+    }
+  },
+  {
+    "id": "exp-wd-int",
+    "acronym": "Exp.W-D.Int.",
+    "status": "completed",
+    "period": "2020–2022",
+    "code": "CNCS – UEFISCDI (TE)",
+    "funder": "CNCS – UEFISCDI",
+    "budget": "431.900 RON (~88.685 EUR)",
+    "pi": {
+      "ro": "Paul Sârbescu",
+      "en": "Paul Sârbescu, PhD"
+    },
+    "title": {
+      "ro": "Explorarea interfeței muncă–condus prin prisma agresivității deplasate și a ruminației",
+      "en": "Driving through 'hell' to get to work? Exploring the work-driving interface through the lens of displaced aggression"
+    },
+    "description": {
+      "ro": "Analizează efectele longitudinale și experimentale ale ruminației asupra interacțiunii dintre experiențele negative la locul de muncă și comportamentul în trafic.",
+      "en": "Examines experimental and longitudinal spillover effects of rumination between negative workplace experiences and simulated/real-world driving behavior."
+    }
+  },
+  {
+    "id": "morunim",
+    "acronym": "MORUNIM",
+    "status": "completed",
+    "period": "2020–2022",
+    "code": "CNCS – UEFISCDI (PD)",
+    "funder": "CNCS – UEFISCDI",
+    "budget": "246.950 RON (~50.683 EUR)",
+    "pi": {
+      "ro": "Asist. Univ. Dr. Cristina Măroiu",
+      "en": "Assist. Prof. Cristina Măroiu, PhD"
+    },
+    "title": {
+      "ro": "Poate experiența incertitudinii să faciliteze actualizarea informației? O investigație în contexte morale",
+      "en": "Can the experience of uncertainty foster information update? An investigation using moral situations"
+    },
+    "description": {
+      "ro": "Investighează modul în care oamenii își formează impresii morale și rolul incertitudinii epistemice în actualizarea judecăților pe baza noilor informații.",
+      "en": "Investigates how people form moral impressions and how belief uncertainty contributes to updating judgments in light of new information."
+    }
+  },
+  {
+    "id": "on-job",
+    "acronym": "ON-JOB",
+    "status": "completed",
+    "period": "2018–2020",
+    "code": "CNCS – UEFISCDI (PD)",
+    "funder": "CNCS – UEFISCDI",
+    "budget": "249.976 RON (~55.550 EUR)",
+    "pi": {
+      "ro": "Conf. Univ. Dr. Andrei Rusu",
+      "en": "Assoc. Prof. Andrei Rusu, PhD"
+    },
+    "title": {
+      "ro": "Creșterea angajabilității persoanelor aflate în căutarea unui loc de muncă printr-o intervenție online comprehensivă",
+      "en": "Increasing job seekers' employability through a new online delivered comprehensive intervention"
+    },
+    "description": {
+      "ro": "Dezvoltarea și testarea unei intervenții psihologice livrate online care integrează mecanisme autoreglatorii și procese automate pentru succesul în căutarea unui loc de muncă.",
+      "en": "Development and testing of an internet-delivered psychological intervention integrating self-regulatory and automatic mechanisms for job search success."
+    }
+  },
+  {
+    "id": "exp-ab-traf",
+    "acronym": "EXP.A-B.TRAF.",
+    "status": "completed",
+    "period": "2018–2020",
+    "code": "CNCS – UEFISCDI (PD)",
+    "funder": "CNCS – UEFISCDI",
+    "budget": "250.000 RON (~55.555 EUR)",
+    "pi": {
+      "ro": "Paul Sârbescu",
+      "en": "Paul Sârbescu, PhD"
+    },
+    "title": {
+      "ro": "Extinderea paradigmei atitudine–comportament în context rutier",
+      "en": "Expanding upon the attitude-behavior paradigm in traffic context: Could we alter everyday life driving behavior?"
+    },
+    "description": {
+      "ro": "Meta-analiză a relației atitudine–viteză, evaluare prin senzori GPS pe smartphone și testarea condiționării evaluative în reducerea comportamentelor riscante în trafic.",
+      "en": "Meta-analysis of speeding attitudes and behavior, smartphone GPS behavioral measurement, and testing evaluative conditioning to reduce risky driving."
+    }
+  },
+  {
+    "id": "te-burnout-2015",
+    "acronym": "Self-Control & Burnout",
+    "status": "completed",
+    "period": "2015–2017",
+    "code": "CNCS – UEFISCDI (TE)",
+    "funder": "CNCS – UEFISCDI",
+    "budget": "549.892 RON (~123.889 EUR)",
+    "pi": {
+      "ro": "Laurențiu P. Maricuțoiu",
+      "en": "Laurențiu P. Maricuțoiu, PhD"
+    },
+    "title": {
+      "ro": "Aplicații ale teoriilor autocontrolului în reducerea epuizării profesionale (burnout)",
+      "en": "Applications of the theories of self-control in reducing occupational burnout"
+    },
+    "description": {
+      "ro": "Dezvoltarea unor intervenții bazate pe modele duale și condiționare evaluativă pentru consolidarea autocontrolului și prevenirea burnout-ului.",
+      "en": "Developing dual-process and evaluative conditioning interventions to strengthen self-control and mitigate occupational burnout."
+    }
+  },
+  {
+    "id": "idei-ec-2013",
+    "acronym": "IDEI – Evaluative Conditioning",
+    "status": "completed",
+    "period": "2013–2015",
+    "code": "CNCS – UEFISCDI (IDEI)",
+    "funder": "CNCS – UEFISCDI",
+    "budget": "1.083.329 RON (~251.937 EUR)",
+    "pi": {
+      "ro": "Keith Payne (cu echipa SOCPERS UVT)",
+      "en": "Keith Payne, PhD (with SOCPERS UVT team)"
+    },
+    "title": {
+      "ro": "Mecanisme cauzale pentru formarea și schimbarea atitudinilor prin condiționare evaluativă",
+      "en": "Causal mechanisms for attitudes formation and attitudes change based on evaluative conditioning"
+    },
+    "description": {
+      "ro": "Studii experimentale dedicate mecanismelor cauzale, conștientizării contingenței și moderatorilor care explică efectele condiționării evaluative.",
+      "en": "Experimental studies investigating causal mechanisms, contingency awareness, and moderators underlying evaluative conditioning effects."
+    }
+  },
+  {
+    "id": "te-implicit-2012",
+    "acronym": "Changing Implicit Cognitions",
+    "status": "completed",
+    "period": "2012–2014",
+    "code": "PN-II-RU-TE-2011-3-0230",
+    "funder": "CNCS – UEFISCDI",
+    "budget": "687.500 RON (~156.250 EUR)",
+    "pi": {
+      "ro": "Prof. Univ. Dr. Florin Alin Sava",
+      "en": "Prof. Florin Alin Sava, PhD"
+    },
+    "title": {
+      "ro": "Schimbarea cognițiilor implicite: o abordare bazată pe dovezi",
+      "en": "Changing implicit cognitions: an evidence-based approach"
+    },
+    "description": {
+      "ro": "Meta-analiză și studii randomizate aplicate în sănătate (renunțare la fumat) și muncă (autoeficacitate în căutarea unui loc de muncă) utilizând condiționarea evaluativă.",
+      "en": "Meta-analysis and randomized trials applying evaluative conditioning in health (smoking cessation) and work (job-seeking self-efficacy)."
+    }
+  },
+  {
+    "id": "idei-smp-2008",
+    "acronym": "Implicit Measures of Personality",
+    "status": "completed",
+    "period": "2008–2011",
+    "code": "CNCS IDEI 1067",
+    "funder": "CNCS",
+    "budget": "500.000 RON (~113.636 EUR)",
+    "pi": {
+      "ro": "Prof. Univ. Dr. Florin Alin Sava",
+      "en": "Prof. Florin Alin Sava, PhD"
+    },
+    "title": {
+      "ro": "Măsurători implicite ale personalității (dezvoltarea Procedurii de Atribuire Semantică – SMP)",
+      "en": "Implicit measures of personality (development of the Semantic Misattribution Procedure – SMP)"
+    },
+    "description": {
+      "ro": "Grantul fondator în cadrul căruia echipa a dezvoltat și validat Procedura de Atribuire Semantică (SMP) pentru evaluarea implicită a personalității.",
+      "en": "Foundational grant through which the team developed and validated the Semantic Misattribution Procedure (SMP) for implicit personality assessment."
+    }
+  }
+]

@@ -47,12 +47,12 @@
       "en": "Regular SOCPERS Lab Meetings"
     },
     "summary": {
-      "ro": "Organizăm periodic întâlniri de laborator dedicate prezentării proiectelor în desfășurare, feedback-ului reciproc pe designuri experimentale, analizei datelor și sesiunilor de tip journal club. Studenții și masteranzii interesați să participe ne pot contacta la ion.ionascu@e-uvt.ro.",
-      "en": "We hold regular lab meetings featuring work-in-progress presentations, peer feedback on experimental designs, data analysis discussions, and journal clubs. Students interested in attending can reach out to ion.ionascu@e-uvt.ro."
+      "ro": "Organizăm periodic întâlniri interne de laborator dedicate prezentării proiectelor în desfășurare, feedback-ului reciproc pe designuri experimentale, analizei datelor și sesiunilor de tip journal club. Participarea ca invitat se poate solicita în prealabil, pe bază de propunere de cercetare sau temă de interes comun, la ion.ionascu@e-uvt.ro.",
+      "en": "We hold regular internal lab meetings featuring work-in-progress presentations, peer feedback on experimental designs, data analysis discussions, and journal clubs. Guest attendance may be requested in advance with a brief research proposal or shared topic of interest via ion.ionascu@e-uvt.ro."
     },
     "ctaLabel": {
-      "ro": "Solicită participarea",
-      "en": "Request to attend"
+      "ro": "Trimite o propunere",
+      "en": "Submit a proposal"
     },
     "ctaHref": "mailto:ion.ionascu@e-uvt.ro?subject=Participare%20intalniri%20laborator%20SOCPERS"
   },

@@ -144,10 +144,9 @@ async function initTeam() {
         ${p.links.uvt ? `<a class="chip-link" href="${p.links.uvt}" target="_blank" rel="noopener noreferrer">Profil UVT</a>` : ''}
       </div>
     ` : '';
-    const photoWrapCls = p.photoFit === 'contain' ? 'team-photo-wrap team-photo-wrap--portrait' : 'team-photo-wrap';
     return `
       <article class="team-card">
-        <div class="${photoWrapCls}">
+        <div class="team-photo-wrap">
           <img src="${p.photo}" alt="${p.name}" loading="lazy">
         </div>
         <div class="team-body">
@@ -162,13 +161,17 @@ async function initTeam() {
   };
 
   const render = (lang) => {
-    const seniorsEl = document.getElementById('team-seniors');
-    const membersEl = document.getElementById('team-members');
+    const coordsEl = document.getElementById('team-coordinators');
+    const postdocsEl = document.getElementById('team-postdocs');
+    const phdsEl = document.getElementById('team-phds');
+    const mastersEl = document.getElementById('team-masters');
     const collabEl = document.getElementById('team-collaborators');
     const alumniEl = document.getElementById('team-alumni');
 
-    if (seniorsEl) seniorsEl.innerHTML = data.seniors.map(p => renderPersonCard(p, lang)).join('');
-    if (membersEl) membersEl.innerHTML = data.members.filter(m => m.active !== false).map(p => renderPersonCard(p, lang)).join('');
+    if (coordsEl) coordsEl.innerHTML = (data.coordinators || []).map(p => renderPersonCard(p, lang)).join('');
+    if (postdocsEl) postdocsEl.innerHTML = (data.postdocs || []).map(p => renderPersonCard(p, lang)).join('');
+    if (phdsEl) phdsEl.innerHTML = (data.phds || []).map(p => renderPersonCard(p, lang)).join('');
+    if (mastersEl) mastersEl.innerHTML = (data.masters || []).map(p => renderPersonCard(p, lang)).join('');
     if (collabEl) {
       collabEl.innerHTML = data.collaborators.map(c => `
         <article class="collab-card">
@@ -195,8 +198,11 @@ async function initPublications() {
   const data = await fetchJson('data/publications.json');
   let activeFilter = 'all';
   let query = '';
+  const PAGE_SIZE = 8;
+  let visibleCount = PAGE_SIZE;
 
   const listEl = document.getElementById('pubs-list');
+  const moreWrapEl = document.getElementById('pubs-more-wrap');
   const booksEl = document.getElementById('books-list');
   const searchEl = document.getElementById('pub-search');
   const filterBtns = document.querySelectorAll('[data-pub-filter]');
@@ -213,12 +219,37 @@ async function initPublications() {
       return matchFilter && matchQuery;
     });
 
+    const shown = filtered.slice(0, visibleCount);
     if (listEl) {
-      listEl.innerHTML = filtered.length
-        ? filtered.map(a => renderPubCard(a, lang)).join('')
+      listEl.innerHTML = shown.length
+        ? shown.map(a => renderPubCard(a, lang)).join('')
         : `<p>${t('pubs.noResults', lang)}</p>`;
       bindApaCopyButtons(listEl);
     }
+
+    if (moreWrapEl) {
+      const remaining = filtered.length - shown.length;
+      if (remaining > 0) {
+        const label = lang === 'ro'
+          ? `Vezi mai multe publicații (+${remaining})`
+          : `View more publications (+${remaining})`;
+        moreWrapEl.innerHTML = `<button type="button" class="btn btn-outline" id="btn-pubs-more">${label}</button>`;
+        moreWrapEl.querySelector('#btn-pubs-more')?.addEventListener('click', () => {
+          visibleCount += PAGE_SIZE;
+          render(getLang());
+        });
+      } else if (filtered.length > PAGE_SIZE) {
+        const lessLabel = lang === 'ro' ? 'Arată mai puține' : 'Show fewer';
+        moreWrapEl.innerHTML = `<button type="button" class="btn btn-outline btn-sm" id="btn-pubs-less">${lessLabel}</button>`;
+        moreWrapEl.querySelector('#btn-pubs-less')?.addEventListener('click', () => {
+          visibleCount = PAGE_SIZE;
+          render(getLang());
+        });
+      } else {
+        moreWrapEl.innerHTML = '';
+      }
+    }
+
     if (booksEl) {
       booksEl.innerHTML = data.booksAndPatents.map(b => `
         <article class="pub-card">
@@ -238,12 +269,14 @@ async function initPublications() {
 
   searchEl?.addEventListener('input', (e) => {
     query = e.target.value;
+    visibleCount = PAGE_SIZE;
     render(getLang());
   });
 
   filterBtns.forEach((btn) => {
     btn.addEventListener('click', () => {
       activeFilter = btn.getAttribute('data-pub-filter');
+      visibleCount = PAGE_SIZE;
       filterBtns.forEach(b => b.classList.toggle('active', b === btn));
       render(getLang());
     });
@@ -255,6 +288,8 @@ async function initPublications() {
 
 async function initGrants() {
   const grants = await fetchJson('data/grants.json');
+  const INITIAL_COMPLETED = 4;
+  let showAllCompleted = false;
 
   const renderGrant = (g, lang) => `
     <article class="grant-card ${g.status === 'active' ? 'grant-card-active' : ''}">
@@ -277,8 +312,35 @@ async function initGrants() {
   const render = (lang) => {
     const activeEl = document.getElementById('grants-active');
     const completedEl = document.getElementById('grants-completed');
+    const moreWrapEl = document.getElementById('grants-more-wrap');
+    const completed = grants.filter(g => g.status !== 'active');
+    const shownCompleted = showAllCompleted ? completed : completed.slice(0, INITIAL_COMPLETED);
+
     if (activeEl) activeEl.innerHTML = grants.filter(g => g.status === 'active').map(g => renderGrant(g, lang)).join('');
-    if (completedEl) completedEl.innerHTML = grants.filter(g => g.status !== 'active').map(g => renderGrant(g, lang)).join('');
+    if (completedEl) completedEl.innerHTML = shownCompleted.map(g => renderGrant(g, lang)).join('');
+
+    if (moreWrapEl) {
+      const remaining = completed.length - shownCompleted.length;
+      if (remaining > 0) {
+        const label = lang === 'ro'
+          ? `Vezi mai multe granturi (+${remaining})`
+          : `View more grants (+${remaining})`;
+        moreWrapEl.innerHTML = `<button type="button" class="btn btn-outline" id="btn-grants-more">${label}</button>`;
+        moreWrapEl.querySelector('#btn-grants-more')?.addEventListener('click', () => {
+          showAllCompleted = true;
+          render(getLang());
+        });
+      } else if (completed.length > INITIAL_COMPLETED) {
+        const lessLabel = lang === 'ro' ? 'Arată mai puține' : 'Show fewer';
+        moreWrapEl.innerHTML = `<button type="button" class="btn btn-outline btn-sm" id="btn-grants-less">${lessLabel}</button>`;
+        moreWrapEl.querySelector('#btn-grants-less')?.addEventListener('click', () => {
+          showAllCompleted = false;
+          render(getLang());
+        });
+      } else {
+        moreWrapEl.innerHTML = '';
+      }
+    }
   };
 
   render(getLang());

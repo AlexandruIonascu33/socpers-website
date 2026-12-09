@@ -1,5 +1,5 @@
 {
-  "seniors": [
+  "coordinators": [
     {
       "id": "florin-sava",
       "name": "Prof. Univ. Dr. Florin Alin Sava",
@@ -23,8 +23,8 @@
       "id": "andrei-rusu",
       "name": "Conf. Univ. Dr. Andrei Rusu",
       "role": {
-        "ro": "Cercetător Senior · Conferențiar universitar, Director Departamentul de Psihologie",
-        "en": "Senior Researcher · Associate Professor, Head of Psychology Department"
+        "ro": "Coordonator Laborator · Conferențiar universitar, Director Departamentul de Psihologie",
+        "en": "Lab Coordinator · Associate Professor, Head of Psychology Department"
       },
       "email": "andrei.rusu@e-uvt.ro",
       "photo": "assets/img/team/andrei-rusu.jpg",
@@ -37,31 +37,11 @@
         "orcid": "https://orcid.org/0000-0003-0036-4149",
         "uvt": "https://fpse.uvt.ro/facultate/conducere-departament/cadre-didactice-psihologie/conf-univ-dr-andrei-rusu/"
       }
-    },
-    {
-      "id": "cristina-maroiu",
-      "name": "Asist. Univ. Dr. Cristina Măroiu",
-      "role": {
-        "ro": "Cercetător Senior · Asistent universitar doctor",
-        "en": "Senior Researcher · Assistant Professor, PhD"
-      },
-      "email": "cristina.maroiu@e-uvt.ro",
-      "photo": "assets/img/team/cristina-maroiu.jpg",
-      "bio": {
-        "ro": "Asistent universitar doctor în cadrul Departamentului de Psihologie (FPSE, UVT). Activitatea sa de cercetare se concentrează pe comportamentul decizional, raționalitate normativă și ecologică, formarea impresiilor morale în condiții de incertitudine (PI al grantului CNCS–UEFISCDI MORUNIM), autodiagnosticare, sănătate mintală, psihoterapie și diferențe individuale.",
-        "en": "Assistant Professor (PhD) at the Department of Psychology (FPSE, UVT). Her research focuses on decision-making behavior, normative and ecological rationality, moral impression formation under uncertainty (PI of the CNCS–UEFISCDI MORUNIM grant), self-diagnosis, mental health, psychotherapy, and individual differences."
-      },
-      "links": {
-        "scholar": "https://scholar.google.com/citations?user=2JAZLQUAAAAJ&hl=en&oi=ao",
-        "orcid": "https://orcid.org/0000-0002-6166-8691",
-        "uvt": "https://fpse.uvt.ro/facultate/conducere-departament/cadre-didactice-psihologie/asist-univ-dr-cristina-maroiu/"
-      }
     }
   ],
-  "members": [
+  "postdocs": [
     {
       "id": "catalina-bunghez",
-      "active": true,
       "name": "Cătălina Bunghez",
       "role": {
         "ro": "Asist. univ. dr. · FPSE, UVT",
@@ -69,15 +49,16 @@
       },
       "email": "catalina.bunghez@e-uvt.ro",
       "photo": "assets/img/team/catalina-bunghez.jpg",
-      "photoFit": "contain",
       "bio": {
         "ro": "Cătălina Bunghez a obținut titlul de doctor în psihologie în 2024 la Universitatea de Vest din Timișoara (UVT). Tema centrală de cercetare a vizat identificarea de distorsiuni negative asociate neuroticismului în procese de învățare bazate pe condiționare, în situații specifice de ambivalență. Temele de interes vizează rolul personalității în formarea atitudinilor prin condiționare și identificarea contextelor încărcate afectiv, ambigue sau incerte care favorizează activarea biasurilor asociate neuroticismului.",
         "en": "Cătălina Bunghez earned her PhD in Psychology in 2024 at West University of Timișoara (UVT). Her doctoral research investigated negative biases associated with neuroticism in conditioning-based learning under ambivalent situations. Her work examines how personality shapes attitude formation through associative learning and how affectively charged, ambiguous, or uncertain contexts activate neuroticism-related biases."
+      },
+      "links": {
+        "scholar": "https://scholar.google.com/citations?user=x_Tja8YAAAAJ"
       }
     },
     {
       "id": "luana-alexa",
-      "active": true,
       "name": "Luana-Maria Alexa",
       "role": {
         "ro": "Cercetător postdoctoral, dr. · FPSE, UVT",
@@ -85,15 +66,16 @@
       },
       "email": "alexa.luana@e-uvt.ro",
       "photo": "assets/img/team/luana-alexa.jpg",
-      "photoFit": "contain",
       "bio": {
         "ro": "Luana-Maria Alexa este cercetător postdoctoral în cadrul Departamentului de Psihologie (FPSE, UVT). Activitatea sa profesională și științifică se concentrează pe psihologia sinelui, cu accent asupra proceselor de autoevaluare, (auto)stigmatizării asociate tulburărilor mintale, psihometriei și analizei de rețea. Cercetările sale explorează relația dintre reprezentările despre sine și sănătatea mintală, la intersecția dintre psihologia socială și cea clinică.",
         "en": "Luana-Maria Alexa is a postdoctoral researcher at the Department of Psychology (FPSE, UVT). Her scientific work centers on the psychology of the self, focusing on self-evaluation processes, internalized stigma in mental disorders, psychometrics, and network analysis. Her research bridges social and clinical psychology to understand how self-representations shape mental health and psychotherapeutic practice."
+      },
+      "links": {
+        "scholar": "https://scholar.google.com/citations?user=YT86CLcAAAAJ"
       }
     },
     {
       "id": "vasile-sirbu",
-      "active": true,
       "name": "Vasile Sîrbu",
       "role": {
         "ro": "Cercetător postdoctoral, dr. · FPSE, UVT",
@@ -101,15 +83,18 @@
       },
       "email": "vasile.sirbu@e-uvt.ro",
       "photo": "assets/img/team/vasile-sirbu.jpg",
-      "photoFit": "contain",
       "bio": {
         "ro": "Vasile Sîrbu este cercetător postdoctoral în cadrul Departamentului de Psihologie (FPSE, UVT). Activitatea sa este orientată spre psihologia clinică, cu expertiză în testarea eficienței intervențiilor psihologice livrate prin aplicații mobile și gamificate și în investigarea mecanismelor de schimbare în reducerea depresiei, anxietății și stresului (evaluate prin măsurători auto-raportate și fiziologice). În prezent studiază factorii care influențează accesarea și furnizarea serviciilor de sănătate mintală în România.",
         "en": "Vasile Sîrbu is a postdoctoral researcher at the Department of Psychology (FPSE, UVT). His work focuses on clinical psychology, evaluating mobile and gamified psychological interventions and their mechanisms of change in reducing depression, anxiety, and stress using both self-report and physiological measures. Currently, he investigates factors shaping access to and delivery of mental health services in Romania."
+      },
+      "links": {
+        "scholar": "https://scholar.google.com/citations?user=MYkaD70AAAAJ"
       }
-    },
+    }
+  ],
+  "phds": [
     {
       "id": "darian-faur",
-      "active": true,
       "name": "Darian Faur",
       "role": {
         "ro": "Asist. univ. drd. · FPSE, UVT",
@@ -120,11 +105,13 @@
       "bio": {
         "ro": "Activitatea didactică și științifică a lui Darian Faur este orientată spre psihopatologie experimentală, personalitate și paradigme de condiționare. Interesele sale vizează relația dimensională dintre personalitate și psihopatologie, explorată atât în contexte ecologice (cu accent pe învățarea emoțională), cât și prin studii observaționale longitudinale, cu aplicabilitate în psihologia personalității și clinică. Activează și în practică clinică privată și în cadrul Centrului de Sănătate Mintală și Luptă Antidrog.",
         "en": "Darian Faur's teaching and research focus on experimental psychopathology, personality, and conditioning paradigms. He examines the dimensional relationship between personality and psychopathology across both ecological contexts (with emphasis on emotional learning) and longitudinal observational studies. Professionally, he also works in private clinical practice and public mental health institutions."
+      },
+      "links": {
+        "scholar": "https://scholar.google.com/citations?user=T7PW68AAAAAJ"
       }
     },
     {
       "id": "raluca-raducan",
-      "active": true,
       "name": "Maria-Raluca Răducan",
       "role": {
         "ro": "Asist. cercetare drd. · FPSE, UVT",
@@ -132,7 +119,6 @@
       },
       "email": "raluca.raducan@e-uvt.ro",
       "photo": "assets/img/team/raluca-raducan.jpg",
-      "photoFit": "contain",
       "bio": {
         "ro": "Activitatea științifică a Ralucăi Răducan se situează în aria psihopatologiei experimentale, cu accent pe învățarea emoțională. Teza sa de doctorat investighează în laborator condiționarea rușinii și a vinovăției în anxietatea socială și rolul reactivității și al reglării emoționale. Studiază relația dintre învățarea emoțională, comportamentele de siguranță și evitarea experiențială, cu implicații pentru terapia prin expunere și contracondiționare, precum și adaptarea instrumentelor psihometrice și analize statistice avansate în R.",
         "en": "Maria-Raluca Răducan works in experimental psychopathology with a focus on emotional learning. Her PhD thesis investigates laboratory conditioning of shame and guilt in social anxiety, alongside emotional reactivity and regulation. She also studies safety behaviors and experiential avoidance with implications for exposure and counterconditioning interventions, psychometric adaptation, and advanced statistical modeling in R."
@@ -140,7 +126,6 @@
     },
     {
       "id": "sidonia-milcu",
-      "active": true,
       "name": "Sidonia Milcu",
       "role": {
         "ro": "Asist. cercetare drd. · FPSE, UVT",
@@ -148,7 +133,6 @@
       },
       "email": "",
       "photo": "assets/img/team/sidonia-milcu.jpg",
-      "photoFit": "contain",
       "bio": {
         "ro": "Sidonia Milcu este psiholog clinician și doctorandă în cadrul Universității de Vest din Timișoara. Experiența sa clinică vizează evaluările clinice, consilierea și intervențiile în domeniul afectiv-anxios și adicții. Interesele sale de cercetare includ rolul emoțiilor auto-referențiale în simptomatologia psihopatologică, adicțiile și domeniile disfuncționale de personalitate, îmbinând design-urile experimentale cu măsurători fiziologice și psihologice.",
         "en": "Sidonia Milcu is a clinical psychologist and PhD candidate at West University of Timișoara, with clinical experience in assessment, counseling, affective-anxiety interventions, and addictions. Her research investigates self-referential emotions in psychopathology, addictions, and maladaptive personality domains, combining experimental paradigms with physiological and psychological measurements."
@@ -156,7 +140,6 @@
     },
     {
       "id": "ana-maria-radu",
-      "active": true,
       "name": "Ana Maria Radu",
       "role": {
         "ro": "Drd., cadru didactic asociat · FPSE, UVT",
@@ -167,11 +150,13 @@
       "bio": {
         "ro": "Activitatea didactică și științifică a Anei Maria Radu are două direcții: psihologia ocupațională și vocațională (construcția carierei sustenabile și reintegrarea profesională a persoanelor cu tulburări psihice severe) și cercetarea clinică în neuroștiințe — studii de electroencefalografie (EEG) bazate pe analiză spectrală și potențiale evocate (ERP) realizate în contexte clinice și instituționale din România. Este psiholog clinician autonom și logoped.",
         "en": "Ana Maria Radu's research spans two core tracks: occupational and vocational psychology (sustainable career building and vocational reintegration for individuals with severe mental disorders) and clinical neuroscience — electroencephalography (EEG) studies using spectral and event-related potential (ERP) analyses in clinical and institutional settings in Romania. She is also an autonomous clinical psychologist and speech therapist."
+      },
+      "links": {
+        "scholar": "https://scholar.google.com/citations?user=p6SVduAAAAAJ"
       }
     },
     {
       "id": "bianca-prisacara",
-      "active": true,
       "name": "Bianca Prisacară",
       "role": {
         "ro": "Drd. · FPSE, UVT",
@@ -186,7 +171,6 @@
     },
     {
       "id": "roxana-radomir-belitoiu",
-      "active": true,
       "name": "Roxana Radomir-Belițoiu",
       "role": {
         "ro": "Drd. · FPSE, UVT",
@@ -197,11 +181,29 @@
       "bio": {
         "ro": "Activitatea științifică a Roxanei Radomir-Belițoiu se concentrează asupra condiționării arousalului și a rolului învățării asociative în modelarea răspunsurilor afective la stimuli vizuali. Interesele sale includ condiționarea afectivă, relația dintre proprietățile perceptive ale stimulilor și răspunsurile emoționale, precum și plasticitatea acestora. Este psiholog specialist în psihologie clinică, psihoterapeut CBT autonom și supervizor în psihologie educațională, cu experiență internațională la TU Dresden și Robert Bosch Stiftung Berlin.",
         "en": "Roxana Radomir-Belițoiu's research focuses on arousal conditioning and the role of associative learning in shaping affective responses to visual stimuli, including the interplay between perceptual properties and emotional plasticity. She is a clinical psychology specialist, autonomous CBT psychotherapist, and educational psychology supervisor, with international experience at TU Dresden and Robert Bosch Stiftung Berlin."
+      },
+      "links": {
+        "scholar": "https://scholar.google.com/citations?user=w-q2IRgAAAAJ"
       }
     },
     {
+      "id": "sebastian-condoiu",
+      "name": "Sebastian Condoiu",
+      "role": {
+        "ro": "Drd. · FPSE, UVT",
+        "en": "PhD Candidate · FPSE, UVT"
+      },
+      "email": "sebastian.condoiu@e-uvt.ro",
+      "photo": "assets/img/team/sebastian-condoiu.jpg",
+      "bio": {
+        "ro": "Sebastian Condoiu este doctorand în cadrul Departamentului de Psihologie (FPSE, UVT). Interesele sale de cercetare includ formarea și schimbarea atitudinilor, judecata morală și procesele decizionale. Cercetarea sa doctorală explorează mecanismele condiționării evaluative, investigând rolul atitudinilor preexistente în formarea și persistența evaluărilor dobândite. Preocupările sale mai largi vizează filosofia științei și a minții, neuroștiințele, comunicarea științei și implicarea comunității în cercetare.",
+        "en": "Sebastian Condoiu is a PhD candidate at the Department of Psychology (FPSE, UVT). His research interests span attitude formation and change, moral judgment, and decision-making processes. His doctoral work explores mechanisms of evaluative conditioning, investigating how preexisting attitudes shape the acquisition and persistence of conditioned evaluations, alongside broader interests in philosophy of science and mind, neuroscience, and science communication."
+      }
+    }
+  ],
+  "masters": [
+    {
       "id": "larisa-crisan",
-      "active": true,
       "name": "Larisa Crișan",
       "role": {
         "ro": "Masterandă, Psihologie Clinică și Psihoterapie · FPSE, UVT",
@@ -213,24 +215,14 @@
         "ro": "Studentă la programul de masterat în Psihologie Clinică și Psihoterapie (FPSE, UVT). Interesele sale de cercetare se structurează în jurul mecanismelor cognitive implicate în raționamentul motivat politic, disonanța cognitivă, gândirea de grup și formarea identității politice și sociale.",
         "en": "Master's student in Clinical Psychology and Psychotherapy (FPSE, UVT). Her research interests center on the cognitive mechanisms underlying politically motivated reasoning, cognitive dissonance, groupthink, and the formation of political and social identity."
       }
-    },
-    {
-      "id": "sebastian-condoiu",
-      "active": false,
-      "name": "Sebastian Condoiu",
-      "role": {
-        "ro": "Membru SOCPERS · FPSE, UVT",
-        "en": "SOCPERS Member · FPSE, UVT"
-      },
-      "email": "",
-      "photo": "",
-      "bio": {
-        "ro": "",
-        "en": ""
-      }
     }
   ],
   "collaborators": [
+    {
+      "name": "Asist. Univ. Dr. Cristina Măroiu",
+      "institution": "Universitatea de Vest din Timișoara, România",
+      "url": "https://scholar.google.com/citations?user=2JAZLQUAAAAJ&hl=en&oi=ao"
+    },
     {
       "name": "Marine Rougier",
       "institution": "Ghent University, Belgium",

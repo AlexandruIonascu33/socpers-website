@@ -94,8 +94,10 @@ export const TRANSLATIONS = {
     "team.phdsH2": "Doctoranzi",
     "team.mastersH2": "Masteranzi",
     "team.collabH2": "Colaboratori",
+    "team.historyEyebrow": "Din 2009",
+    "team.historyH2": "Istoricul laboratorului",
+    "team.historyText": "Fondat în 2009 în jurul grantului IDEI privind evaluarea implicită a personalității (2008–2011) — prin care a fost introdusă Procedura de Atribuire Semantică (SMP) — laboratorul SOCPERS s-a dezvoltat prin mobilități internaționale (2010–2013), Workshop-ul de Condiționare Evaluativă (2012) și găzduirea celei de-a 18-a Conferințe Europene de Personalitate (ECP18, 2016) la Timișoara. În ultimul deceniu, activitatea laboratorului s-a extins prin proiecte europene și naționale majore, inclusiv Horizon 2020 LEARNVUL (2021–2023), WINMPC (2025–2026) și consorțiul RoMentalHealth (2026–2030).",
     "team.alumniH2": "Foști Membri & Alumni",
-    "team.historyText": "Fondat la finalul anilor 2000 în jurul grantului IDEI privind evaluarea implicită a personalității (2008–2011) — prin care a fost introdusă Procedura de Atribuire Semantică (SMP) — laboratorul SOCPERS s-a dezvoltat prin mobilități internaționale (2010–2013), Workshop-ul de Condiționare Evaluativă (2012) și găzduirea celei de-a 18-a Conferințe Europene de Personalitate (ECP18, 2016) la Timișoara. În ultimul deceniu, activitatea laboratorului s-a extins prin proiecte europene și naționale majore, inclusiv Horizon 2020 LEARNVUL (2021–2023), WINMPC (2025–2026) și consorțiul RoMentalHealth (2026–2030).",
 
     // Publications page
     "pubs.title": "Publicații | SOCPERS Lab – UVT",
@@ -250,8 +252,10 @@ export const TRANSLATIONS = {
     "team.phdsH2": "PhD Candidates",
     "team.mastersH2": "Master's Students",
     "team.collabH2": "Collaborators",
+    "team.historyEyebrow": "Since 2009",
+    "team.historyH2": "Lab History",
+    "team.historyText": "Founded in 2009 around the pioneering IDEI grant on implicit personality assessment (2008–2011)—which introduced the Semantic Misattribution Procedure (SMP)—the SOCPERS Lab grew through international visiting-scholar mobilities (2010–2013), the 2012 Evaluative Conditioning workshop, and hosting the 18th European Conference on Personality (ECP18, 2016) in Timișoara. Over the past decade, the lab has expanded through major European and national grants including Horizon 2020 LEARNVUL (2021–2023), WINMPC (2025–2026), and the RoMentalHealth consortium (2026–2030).",
     "team.alumniH2": "Past Members & Alumni",
-    "team.historyText": "Founded in the late 2000s around the pioneering IDEI grant on implicit personality assessment (2008–2011)—which introduced the Semantic Misattribution Procedure (SMP)—the SOCPERS Lab grew through international visiting-scholar mobilities (2010–2013), the 2012 Evaluative Conditioning workshop, and hosting the 18th European Conference on Personality (ECP18, 2016) in Timișoara. Over the past decade, the lab has expanded through major European and national grants including Horizon 2020 LEARNVUL (2021–2023), WINMPC (2025–2026), and the RoMentalHealth consortium (2026–2030).",
 
     // Publications page
     "pubs.title": "Publications | SOCPERS Lab – UVT",

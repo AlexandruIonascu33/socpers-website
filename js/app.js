@@ -147,7 +147,7 @@ async function initTeam() {
     return `
       <article class="team-card">
         <div class="team-photo-wrap">
-          <img src="${p.photo}" alt="${p.name}" loading="lazy">
+          <img src="${p.photo}${p.photo.includes('?') ? '&' : '?'}v=4" alt="${p.name}" loading="lazy">
         </div>
         <div class="team-body">
           <span class="team-role">${p.role[lang]}</span>

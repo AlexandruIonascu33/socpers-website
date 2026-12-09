@@ -6,7 +6,7 @@ export const TRANSLATIONS = {
     "nav.publications": "Publicații",
     "nav.grants": "Granturi",
     "nav.news": "Noutăți",
-    "nav.join": "Contribuie",
+    "nav.join": "Colaborare",
     "footer.faculty": "Facultatea de Psihologie și Științe ale Educației",
     "footer.university": "Universitatea de Vest din Timișoara",
     "footer.address": "Str. Paris nr. 1, Timișoara, România",
@@ -22,7 +22,7 @@ export const TRANSLATIONS = {
     "home.heroH1": "Descifrând <em>mintea umană</em>,<br>studiu cu studiu.",
     "home.heroLead": "SOCPERS reunește profesori, cercetători postdoctorali, doctoranzi și masteranzi cu competențe vaste — din psihologia clinică și psihopatologia experimentală până la psihologia organizațională, cogniția socială, învățarea afectivă, neuroștiințe și intervenții digitale sau bazate pe AI. Ne ghidează excelența metodologică, feedback-ul colegial reciproc și Open Science.",
     "home.ctaScience": "Cercetarea noastră",
-    "home.ctaStudy": "Contribuie & Colaborare →",
+    "home.ctaStudy": "Colaborare & Studii →",
     "home.missionEyebrow": "Despre laborator",
     "home.missionH2": "Un hub colaborativ unde domenii diverse se întâlnesc în jurul cercetării riguroase",
     "home.missionP1": "Activitatea echipei noastre acoperă întregul spectru dintre mecanismele cognitive fundamentale și aplicațiile din viața reală: de la condiționarea evaluativă, arousal, evaluarea amenințării, rușine, vinovăție, dependențe și neuroștiințe clinice, până la psihologia sinelui, (auto)stigmatizare, decizie morală sub incertitudine, efecte de halo în organizații, intervenții AI de debiasing, cariere sustenabile și intervenții digitale validate pentru sănătate mintală și muncă.",
@@ -49,7 +49,7 @@ export const TRANSLATIONS = {
     "home.allNewsCta": "Vezi toate noutățile →",
     "home.ctaEyebrow": "De ce contează munca noastră",
     "home.ctaH2": "Folosim dovezi empirice pentru a înțelege mintea și a îmbunătăți starea de bine.",
-    "home.ctaBtn": "Contribuie la cercetare",
+    "home.ctaBtn": "Propune o colaborare",
 
     // Research page
     "research.title": "Cercetare | SOCPERS Lab – UVT",
@@ -136,10 +136,10 @@ export const TRANSLATIONS = {
     "news.filterPublication": "Publicații",
 
     // Join page
-    "join.title": "Contribuie | SOCPERS Lab – UVT",
-    "join.eyebrow": "Contribuții & Propuneri de Colaborare",
-    "join.h1": "Contribuie la cercetarea <em>SOCPERS</em>",
-    "join.lead": "Susținem schimbul academic și contribuțiile riguroase la proiectele noastre — fie prin participarea la studiile viitoare ale laboratorului, fie prin propuneri concrete de cercetare sau colaborare științifică.",
+    "join.title": "Colaborare | SOCPERS Lab – UVT",
+    "join.eyebrow": "Parteneriate, Propuneri & Studii",
+    "join.h1": "Colaborează cu laboratorul <em>SOCPERS</em>",
+    "join.lead": "Suntem deschiși dialogului academic și parteneriatelor științifice riguroase — fie prin propuneri concrete de cercetare și colaborări instituționale, fie prin participarea la studiile viitoare ale laboratorului.",
     "join.c1Tag": "În pregătire · Recrutare nedeschisă",
     "join.c1Title": "Studii viitoare (recrutarea nu este încă deschisă)",
     "join.c1Text": "Pregătim două studii noi — un studiu în desfășurare legat de mecanismele dependenței și un studiu despre formarea impresiilor organizaționale. Recrutarea participanților nu este încă deschisă; ne poți lăsa un mesaj dacă dorești să fii anunțat(ă) când începe.",
@@ -162,7 +162,7 @@ export const TRANSLATIONS = {
     "nav.publications": "Publications",
     "nav.grants": "Grants",
     "nav.news": "News",
-    "nav.join": "Contribute",
+    "nav.join": "Collaborate",
     "footer.faculty": "Faculty of Psychology and Educational Sciences",
     "footer.university": "West University of Timișoara",
     "footer.address": "1 Paris Street, Timișoara, Romania",
@@ -178,7 +178,7 @@ export const TRANSLATIONS = {
     "home.heroH1": "Unraveling the <em>human mind</em>,<br>one study at a time.",
     "home.heroLead": "SOCPERS brings together faculty, postdoctoral researchers, PhD candidates, and master's students with broad expertise — from clinical psychology and experimental psychopathology to organizational psychology, social cognition, affective learning, neuroscience, and digital or AI-assisted interventions. We are united by methodological rigor, peer feedback, and Open Science.",
     "home.ctaScience": "Our Science",
-    "home.ctaStudy": "Contribute & Collaborate →",
+    "home.ctaStudy": "Collaborate & Studies →",
     "home.missionEyebrow": "About the lab",
     "home.missionH2": "A collaborative hub uniting diverse psychology domains around rigorous research",
     "home.missionP1": "Our team spans the full spectrum from foundational cognitive mechanisms to real-world impact: from evaluative and arousal conditioning, threat appraisal, shame, guilt, addictions, and clinical neuroscience, to psychology of the self, internalized stigma, moral decision-making under uncertainty, organizational halo effects, AI debiasing interventions, sustainable careers, and validated digital mental-health and workplace interventions.",
@@ -205,7 +205,7 @@ export const TRANSLATIONS = {
     "home.allNewsCta": "View all updates →",
     "home.ctaEyebrow": "Why this work matters",
     "home.ctaH2": "We use empirical evidence to understand the mind and improve human well-being.",
-    "home.ctaBtn": "Contribute to our research",
+    "home.ctaBtn": "Propose a Collaboration",
 
     // Research page
     "research.title": "Research | SOCPERS Lab – UVT",
@@ -292,10 +292,10 @@ export const TRANSLATIONS = {
     "news.filterPublication": "Publications",
 
     // Join page
-    "join.title": "Contribute | SOCPERS Lab – UVT",
-    "join.eyebrow": "Contributions & Research Proposals",
-    "join.h1": "Contribute to <em>SOCPERS</em> Research",
-    "join.lead": "We welcome rigorous academic exchange and meaningful contributions to our work — whether by taking part in upcoming studies or by sharing concrete research and collaboration proposals.",
+    "join.title": "Collaborate | SOCPERS Lab – UVT",
+    "join.eyebrow": "Partnerships, Proposals & Studies",
+    "join.h1": "Collaborate with <em>SOCPERS</em> Lab",
+    "join.lead": "We welcome rigorous academic exchange and scientific partnerships — whether through concrete research proposals and institutional collaborations, or through participation in our upcoming studies.",
     "join.c1Tag": "Upcoming · Recruitment Not Yet Open",
     "join.c1Title": "Upcoming Studies (Recruitment Not Yet Open)",
     "join.c1Text": "We are preparing two upcoming studies — an ongoing study on addiction mechanisms and an upcoming study on organizational impression formation. Participant recruitment is not open yet; email us if you would like to be notified once sign-ups open.",

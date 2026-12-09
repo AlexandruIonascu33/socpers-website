@@ -58,6 +58,25 @@
       }
     },
     {
+      "id": "florina-huzoaica",
+      "name": "Florina-Gabriela Huzoaica",
+      "role": {
+        "ro": "Asist. cercetare dr. · FPSE, UVT",
+        "en": "Research Assistant, PhD · FPSE, UVT"
+      },
+      "email": "",
+      "photo": "assets/img/team/florina-huzoaica.jpg",
+      "bio": {
+        "ro": "Florina-Gabriela Huzoaica este asistent de cercetare și doctor în psihologie (UVT, 2025) în cadrul Departamentului de Psihologie (FPSE, UVT). Activitatea sa vizează psihologia experimentală, personalitatea și psihologia socială, cu accent pe mecanismele de învățare (condiționare afectivă, condiționarea dezgustului, inferențe spontane de trăsături), formarea impresiilor și dezvoltarea de intervenții pentru reducerea discriminării și a stereotipurilor. A participat în proiectele Horizon 2020 LEARNVUL, AFFLEARN și RoMentalHealth.",
+        "en": "Florina-Gabriela Huzoaica is a research assistant (PhD in Psychology, UVT, 2025) at the Department of Psychology (FPSE, UVT). Her work spans experimental, personality, and social psychology, focusing on associative learning mechanisms (evaluative and disgust conditioning, spontaneous trait inference), impression formation, and interventions aimed at reducing discrimination and stereotypes. She has contributed to Horizon 2020 LEARNVUL, AFFLEARN, and RoMentalHealth."
+      },
+      "links": {
+        "scholar": "https://scholar.google.com/citations?user=9tPxs5cAAAAJ&hl=ro&oi=ao",
+        "orcid": "https://orcid.org/0009-0005-1977-4895",
+        "uvt": "https://fpse.uvt.ro/facultate/conducere-departament/cadre-didactice-psihologie/asist-cercetare-dr-florina-gabriela-huzoaica/"
+      }
+    },
+    {
       "id": "luana-alexa",
       "name": "Luana-Maria Alexa",
       "role": {

@@ -396,7 +396,19 @@ p {
 .hero-content {
   position: relative;
   z-index: 1;
-  max-width: 650px;
+  max-width: 740px;
+}
+
+.hero-content h1 {
+  font-size: clamp(2.15rem, 3.8vw, 3.35rem);
+  line-height: 1.14;
+  letter-spacing: -0.025em;
+  margin-bottom: 1.25rem;
+}
+
+.hero-content h1 em {
+  font-weight: 500;
+  font-size: 1.05em;
 }
 
 .hero-lead {
@@ -742,17 +754,23 @@ p {
 
 .team-photo-wrap {
   width: 100%;
-  aspect-ratio: 1 / 1;
-  max-height: 310px;
-  background: var(--bg-tint-sky);
+  height: 295px;
+  background: #FFFFFF;
+  padding: 14px 14px 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   overflow: hidden;
 }
 
 .team-photo-wrap img {
-  width: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
   height: 100%;
-  object-fit: cover;
-  object-position: center 20%;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(11, 31, 58, 0.08);
 }
 
 .load-more-wrap {
@@ -1076,8 +1094,8 @@ p {
     gap: 1.35rem;
   }
   .team-photo-wrap {
-    aspect-ratio: 1 / 1;
-    max-height: 270px;
+    height: 255px;
+    padding: 12px 12px 4px;
   }
   .questions-grid,
   .news-grid,
@@ -1109,7 +1127,7 @@ p {
     grid-template-columns: 1fr;
   }
   .team-photo-wrap {
-    max-height: 290px;
+    height: 275px;
   }
   .pub-card {
     flex-direction: column;
